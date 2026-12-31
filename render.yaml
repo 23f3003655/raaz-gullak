@@ -1,0 +1,22 @@
+databases:
+  - name: raaz-gullak-db
+    plan: free
+
+services:
+  - type: web
+    name: raaz-gullak
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: raaz-gullak-db
+          property: connectionString
+      - key: UPI_ID
+        value: abhikumarkaman@okhdfcbank
+      - key: UPI_NAME
+        value: Abhishek Kumar
+      - key: UPI_AMOUNT
+        value: "5"
