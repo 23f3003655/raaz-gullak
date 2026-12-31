@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title>
+<meta name="description" content="__DESC__">
+<meta property="og:title" content="__TITLE__">
+<meta property="og:description" content="__DESC__">
+<meta name="theme-color" content="#0E3B36">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='54' r='42' fill='%23C8562F'/><rect x='30' y='26' width='40' height='8' rx='4' fill='%23431a0d'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E3B36;--deep:#092925;--clay:#C8562F;--clay2:#A9421F;--gold:#F7B733;--paper:#FFF6E3;--ink:#2B1710;--soft:#CFE3DC}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--paper);font:500 17px/1.5 'Baloo 2',system-ui,sans-serif;min-height:100vh}
+main{max-width:480px;margin:0 auto;padding:20px 20px 48px}
+.brand{font-weight:800;font-size:18px;color:var(--gold);text-decoration:none}
+h1{font-weight:800;font-size:clamp(32px,9vw,42px);line-height:1.12;margin:8px 0 10px;text-wrap:balance;overflow-wrap:anywhere}
+h1 b{color:var(--gold)}
+p{margin:0 0 14px}
+.sub{color:var(--soft)}
+.small{font-size:14.5px;color:var(--soft)}
+.pot{display:block;width:min(270px,70vw);margin:6px auto 0;overflow:visible}
+.half{transition:transform .8s cubic-bezier(.3,1.5,.5,1);transform-box:fill-box;transform-origin:50% 100%}
+.broken .l{transform:translateX(-16px) rotate(-9deg)}
+.broken .r{transform:translateX(16px) rotate(9deg)}
+.drop{animation:drop .9s ease-in forwards}
+@keyframes drop{from{transform:translateY(-60px)}to{transform:translateY(42px)}}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:2px solid transparent;border-radius:12px;padding:12px 14px}
+textarea{font-family:Kalam,cursive;font-size:20px;line-height:1.5;min-height:150px;resize:vertical;display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button,.btn{display:block;width:100%;margin-top:14px;padding:13px 18px;border:0;border-radius:12px;background:var(--gold);color:var(--ink);font:700 18px/1.3 'Baloo 2',sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+button:hover,.btn:hover{filter:brightness(1.07)}
+button:disabled{opacity:.6;cursor:wait}
+.ghost{background:none;color:var(--paper);box-shadow:inset 0 0 0 2px #ffffff55}
+.err{color:#FFC2AE;font-weight:700;min-height:1.5em;margin:8px 0 0}
+.right{text-align:right;margin:4px 0 0}
+.count{display:flex;justify-content:center;gap:10px;margin:18px 0;font-variant-numeric:tabular-nums}
+.count div{background:var(--deep);border-radius:12px;padding:8px 0;width:78px;text-align:center;font-size:13px;color:var(--soft)}
+.count strong{display:block;font-size:30px;line-height:1.15;color:var(--gold)}
+.note{background:var(--paper);color:var(--ink);border-radius:4px;padding:18px 18px 12px;margin:16px 0}
+.note:nth-child(even){background:#FFE3A6}
+.note p{font:400 20px/1.5 Kalam,cursive;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 8px}
+.note footer{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700;overflow-wrap:anywhere}
+.note button{width:auto;margin:0;padding:8px 10px;background:none;color:var(--clay2);font-size:14.5px;text-decoration:underline}
+.upi{margin-top:44px;background:var(--deep);border-radius:18px;padding:22px;text-align:center}
+.upi h2{margin:0 0 4px;font-size:24px;line-height:1.2}
+.qr{width:200px;background:#fff;border-radius:12px;margin:14px auto;overflow:hidden}
+.qr svg{display:block;width:100%}
+.upi code{font:700 17px 'Baloo 2',sans-serif;overflow-wrap:anywhere}
+.faq{margin-top:32px}
+details{border-top:1px solid #ffffff2b;padding:12px 0}
+summary{font-weight:700;cursor:pointer}
+details p{margin:8px 0 0;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.half{transition:none}.drop{animation:none;opacity:0}}
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="/">Raaz Gullak</a>
+
+  <svg class="pot" id="pot" viewBox="0 0 300 270" role="img" aria-label="Mitti ki gullak">
+    <defs>
+      <clipPath id="cl"><path d="M-20-20H150L138 50 164 92 136 136 162 182 144 224 152 300H-20Z"/></clipPath>
+      <clipPath id="cr"><path d="M320-20H150L138 50 164 92 136 136 162 182 144 224 152 300H320Z"/></clipPath>
+      <g id="body">
+        <path d="M150 22c10 0 16 7 16 15 62 10 108 52 108 112 0 62-52 104-124 104S26 211 26 149c0-60 46-102 108-112 0-8 6-15 16-15Z" fill="#C8562F"/>
+        <path d="M274 149c0 62-52 104-124 104-40 0-74-13-96-36 90 22 170-10 196-122 15 15 24 33 24 54Z" fill="#A9421F"/>
+        <path d="M34 122q116 34 232 0M28 158q122 38 244 0" fill="none" stroke="#FFF6E3" stroke-width="4"/>
+        <path d="M46 146l12-12 12 16 12-12 12 16 12-13 13 15 13-14 13 14 13-14 13 14 13-15 12 13 12-16 12 12 12-16 12 12" fill="none" stroke="#F7B733" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="108" y="66" width="84" height="13" rx="6.5" fill="#431A0D"/>
+      </g>
+    </defs>
+    <g id="slip" hidden><rect x="124" y="14" width="52" height="40" rx="3" fill="#FFF6E3"/><path d="M132 26h36M132 35h26" stroke="#A9421F" stroke-width="3"/></g>
+    <g class="half l"><g clip-path="url(#cl)"><use href="#body"/></g></g>
+    <g class="half r"><g clip-path="url(#cr)"><use href="#body"/></g></g>
+  </svg>
+
+  <div id="view"><p class="sub" role="status">Gullak dhoondh rahe hain…</p></div>
+
+  <section class="faq">
+    <details><summary>Notes kaun padh sakta hai?</summary><p>Site par sirf gullak ka maalik, aur woh bhi time aane ke baad. Notes database mein save hote hain, jise site chalane wala dekh sakta hai, isliye card number ya password jaisi cheez mat likhna.</p></details>
+    <details><summary>Kya mera naam pata chalega?</summary><p>Naam khaali chhodoge toh "Gumnaam" dikhega. Lekin jo likha hai usse koi andaza laga sakta hai.</p></details>
+    <details><summary>Apni gullak dobara kaise kholun?</summary><p>Usi browser mein apna link kholo. Doosre phone ke liye apna private link save kar lo.</p></details>
+  </section>
+</main>
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+const view = $('#view'), pot = $('#pot');
+const id = (location.pathname.match(/^\/g\/([a-f0-9]{12})$/) || [])[1];
+const store = {
+  get: (k) => { try { return localStorage.getItem(k) } catch { return null } },
+  set: (k, v) => { try { localStorage.setItem(k, v) } catch {} }
+};
+let key = '';
+if (id) {
+  const h = location.hash.match(/^#key=([\w-]+)$/);
+  if (h) { store.set('gullak:' + id, h[1]); history.replaceState(null, '', location.pathname); }
+  key = (h && h[1]) || store.get('gullak:' + id) || '';
+}
+async function api(path, method = 'GET', body) {
+  let r;
+  try {
+    r = await fetch('/api/' + path, { method, headers: { 'Content-Type': 'application/json', 'X-Key': key }, body: body && JSON.stringify(body) });
+  } catch { throw new Error('Internet check karo aur dobara try karo.'); }
+  const d = await r.json().catch(() => ({ error: 'Server mein dikkat hai, dobara try karo.' }));
+  if (!r.ok) throw new Error(d.error);
+  return d;
+}
+// Fixed markup only. User text always goes in through textContent.
+function show(html, text = {}) {
+  view.innerHTML = html;
+  for (const k in text) view.querySelectorAll(`[data-t="${k}"]`).forEach((e) => (e.textContent = text[k]));
+}
+function onSubmit(fn) {
+  const f = $('form', view), b = $('button', f), e = $('.err', f);
+  f.onsubmit = async (ev) => {
+    ev.preventDefault(); e.textContent = ''; b.disabled = true;
+    try { await fn(f) } catch (x) { e.textContent = x.message; b.disabled = false }
+  };
+}
+async function copy(btn, text) {
+  const old = btn.dataset.old || (btn.dataset.old = btn.textContent);
+  try { await navigator.clipboard.writeText(text); btn.textContent = 'Copy ho gaya'; }
+  catch { prompt('Yahan se copy karo:', text); }
+  setTimeout(() => (btn.textContent = old), 1800);
+}
+const when = (t) => new Date(t).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+
+function price(t) {
+  api('upi').then(({ upi }) => { const e = $('.price', view); if (upi && e) { e.textContent = t.replace('{a}', '₹' + upi.amount); e.hidden = false; } }).catch(() => {});
+}
+function home() {
+  show(`<h1>Doston ke <b>raaz</b>, tumhari gullak mein</h1>
+    <p class="sub">Link bhejo, dost note daalenge. Time aane par gullak phootegi, tab tak tum bhi nahi padh sakte.</p>
+    <form><label for="n">Tumhara naam</label><input id="n" maxlength="40" required autocomplete="given-name">
+    <label for="w">Kab phode?</label><select id="w"><option value="tonight">Aaj raat 12 baje</option><option value="week">7 din baad, raat 12 baje</option><option value="newyear">New Year ki raat 12 baje</option></select>
+    <p class="small price" style="margin:12px 0 0" hidden></p><button>Meri gullak banao</button><p class="err" role="alert"></p></form>`);
+  price('Banana free hai. Time aane par notes padhne ke liye {a} UPI se dene honge.');
+  onSubmit(async (f) => {
+    const j = await api('jars', 'POST', { name: f.n.value, when: f.w.value });
+    store.set('gullak:' + j.id, j.key);
+    location.href = `/g/${j.id}#key=${j.key}`;
+  });
+}
+function visitor(j) {
+  if (j.open) return show(`<h1><b data-t="name"></b> ki gullak phoot chuki hai</h1><p class="sub">Ab isme note nahi ja sakta.</p><a class="btn" href="/">Apni gullak banao</a>
+    <p class="small" style="margin-top:14px">Yeh tumhari hai? Usi browser mein ya apne private link se kholo.</p>`, { name: j.name });
+  show(`<h1><b data-t="name"></b> ke baare mein kuch bolo</h1>
+    <p class="sub"><span data-t="c"></span> <span data-t="t"></span> ko khulegi.</p>
+    <form><label for="b">Tumhara note</label><textarea id="b" maxlength="500" required></textarea><p class="small right" id="len">0/500</p>
+    <label for="s">Naam (chaho toh)</label><input id="s" maxlength="40" placeholder="Gumnaam">
+    <button>Gullak mein daalo</button><p class="err" role="alert"></p></form>`,
+    { name: j.name, c: j.count ? `${j.count} note andar hain.` : 'Pehla note tumhara ho sakta hai.', t: when(j.unlock) });
+  $('#b').oninput = (e) => ($('#len').textContent = e.target.value.length + '/500');
+  onSubmit(async (f) => {
+    await api(`jars/${id}/notes`, 'POST', { body: f.b.value, sender: f.s.value });
+    const s = $('#slip'); s.removeAttribute('hidden'); s.classList.add('drop');
+    show(`<h1>Note andar chala gaya</h1><p class="sub"><span data-t="name"></span> ise <span data-t="t"></span> se pehle nahi padh sakte.</p>
+      <a class="btn" href="/">Apni gullak banao</a><button class="ghost" type="button" id="more">Ek aur note daalo</button>`, { name: j.name, t: when(j.unlock) });
+    $('#more').onclick = () => location.reload();
+    scrollTo({ top: 0 });
+  });
+}
+function sealed(j) {
+  const link = location.origin + '/g/' + id;
+  show(`<h1><b data-t="c"></b> andar hain</h1>
+    <p class="sub"><span data-t="t"></span> ko phootegi. Tab tak link doston ko bhejo.</p>
+    <div class="count" role="timer"><div><strong id="d"></strong>din</div><div><strong id="h"></strong>ghante</div><div><strong id="m"></strong>minute</div><div><strong id="s"></strong>second</div></div>
+    <a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp par bhejo</a>
+    <button class="ghost" id="cp" type="button">Doston wala link copy karo</button>
+    <button class="ghost" id="pv" type="button">Mera private link copy karo</button>
+    <p class="small" style="margin-top:12px">Private link kisi ko mat dena, usse tumhare notes khul jayenge.</p><p class="small price" hidden></p>`,
+    { c: `${j.count} note`, t: when(j.unlock) });
+  price('Khulne ke time {a} UPI se dene honge.');
+  $('#wa').href = 'https://wa.me/?text=' + encodeURIComponent('Mere baare mein kuch bolo, naam chhupa sakte ho. Meri gullak time aane par hi phootegi: ' + link);
+  $('#cp').onclick = (e) => copy(e.target, link);
+  $('#pv').onclick = (e) => copy(e.target, link + '#key=' + key);
+  const skew = j.now - Date.now();
+  const tick = () => {
+    const s = Math.max(0, Math.ceil((j.unlock - Date.now() - skew) / 1000));
+    [['d', s / 86400], ['h', s / 3600 % 24], ['m', s / 60 % 60], ['s', s % 60]].forEach(([k, v]) => ($('#' + k).textContent = String(Math.floor(v)).padStart(2, '0')));
+    if (!s) { clearInterval(iv); setTimeout(load, 700); }
+  };
+  const iv = setInterval(tick, 1000); tick();
+  const poll = setInterval(async () => {
+    if (!$('#cp')) return clearInterval(poll);
+    if (document.hidden) return;
+    try { const n = await api('jars/' + id); const c = $('[data-t=c]', view); if (c && !n.open) c.textContent = `${n.count} note`; } catch {}
+  }, 30000);
+}
+function opened(j) {
+  show(`<h1>Gullak phoot gayi!</h1><p class="sub" data-t="c"></p><div id="list"></div><a class="btn" href="/">Nayi gullak banao</a>`,
+    { c: j.notes.length ? `${j.notes.length} note nikle.` : 'Is baar koi note nahi aaya. Nayi gullak banao aur link zyada doston ko bhejo.' });
+  setTimeout(() => pot.classList.add('broken'), 250);
+  for (const n of j.notes) {
+    const a = document.createElement('article'), p = document.createElement('p'), f = document.createElement('footer'), s = document.createElement('span'), b = document.createElement('button');
+    a.className = 'note'; p.textContent = n.body; s.textContent = n.sender || 'Gumnaam'; b.textContent = 'Hatao'; b.type = 'button';
+    b.onclick = async () => {
+      if (!confirm('Yeh note hamesha ke liye hata dein?')) return;
+      try { await api(`jars/${id}/notes/${n.id}`, 'DELETE'); a.remove() } catch (x) { alert(x.message) }
+    };
+    f.append(s, b); a.append(p, f); $('#list').append(a);
+  }
+}
+async function payment(j) {
+  const { upi } = await api('upi');
+  show(`<h1>Time ho gaya, <b data-t="c"></b> andar hain</h1>
+    <section class="upi" style="margin-top:18px"><h2>Gullak phodne ke liye <span data-t="a"></span></h2>
+    <div class="qr" id="qr" role="img" aria-label="UPI QR code"></div><div data-t="n"></div><code data-t="i"></code>
+    <a class="btn" id="ul">UPI app mein kholo</a><button class="ghost" id="uc" type="button">UPI ID copy karo</button></section>
+    <form><label for="u">UPI transaction number (UTR)</label><input id="u" inputmode="numeric" autocomplete="off" maxlength="16" placeholder="12 digit" required>
+    <p class="small" style="margin-top:8px">Payment ke baad UPI app mein us payment ki detail mein milega. UPI PIN yahan kabhi mat daalna.</p>
+    <button>Gullak phodo</button><p class="err" role="alert"></p></form>`,
+    { c: `${j.count} note`, a: '₹' + upi.amount, n: upi.name, i: upi.id });
+  $('#qr').innerHTML = upi.qr; $('#ul').href = upi.link;
+  $('#uc').onclick = (e) => copy(e.target, upi.id);
+  onSubmit(async (f) => { await api(`jars/${id}/pay`, 'POST', { utr: f.u.value }); await load(); scrollTo({ top: 0 }); });
+}
+async function load() {
+  if (!id) return home();
+  try { const j = await api('jars/' + id); await (j.owner ? (j.pay ? payment : j.open ? opened : sealed) : visitor)(j); }
+  catch (e) { show(`<h1>Gullak nahi khuli</h1><p class="sub" data-t="e"></p><button type="button" id="re">Dobara try karo</button><a class="btn ghost" href="/">Apni gullak banao</a>`, { e: e.message }); $('#re').onclick = load; }
+}
+load();
+</script>
+</body>
+</html>
